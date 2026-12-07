@@ -17,6 +17,10 @@ Some other publications in magazines/podcasts I was part of.
 
 ## Podcasts
 
+# Searchbarcrawl
+* <a href="https://www.youtube.com/watch?v=jMMJjuNb7sg" target="_blank"> Marketers Are Data Poisoning AI — Whiskey and Hackers with Ties Van de Ven.</a>
+* <a href="https://open.spotify.com/episode/4uGQ4IdbFa7abYDcnRcAkT" target="_blank">Spotify</a>
+
 # VerboseMode
 * <a href="https://www.youtube.com/live/SKNsHFtDaKQ" target="_blank">#VerboseMode at #Dev2Next 2025 with Ties van de Ven on functional programming.</a>
 

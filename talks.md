@@ -14,6 +14,7 @@ tr:nth-child(odd) {background-color: #B0C4DE;}
 
 {:.custom-table}
 
+Voxxed days Zurich (Zurich) | 2027 | The Hexagonal Hangover || <a href="https://docs.google.com/presentation/d/1qrm_ZB-8AInD_zpwfgVcKdIpj8Uq_WthTs1U2tDEomA/edit?usp=sharing" target="_blank" class="fa-solid fa-chalkboard"></a>
 
 
 # Talks I have given
